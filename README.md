@@ -34,25 +34,25 @@
 ## The repos I contributed to
 | ID  |                               REPO                                |                              FIRSTDATE                              |                              LASTDATE                               | LANGUAGE |                                        PRCOUNT                                         |
 |-----|-------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|----------|----------------------------------------------------------------------------------------|
-|   1 | [WeChatICU-ForMac](https://github.com/MustangYM/WeChatICU-ForMac) | [2021-04-14](https://github.com/MustangYM/WeChatICU-ForMac/pull/32) | [2021-05-07](https://github.com/MustangYM/WeChatICU-ForMac/pull/35) | md       | [2](https://github.com/MustangYM/WeChatICU-ForMac/pulls?q=is%3Apr+author%3Aacumen1005) |
-|   2 | [flutter](https://github.com/flutter/flutter)                     | [2023-02-06](https://github.com/flutter/flutter/pull/120081)        | [2023-03-19](https://github.com/flutter/flutter/pull/122973)        | Dart     | [2](https://github.com/flutter/flutter/pulls?q=is%3Apr+author%3Aacumen1005)            |
-|   3 | [zlldb](https://github.com/everettjf/zlldb)                       | [2021-04-25](https://github.com/everettjf/zlldb/pull/3)             | [2021-04-25](https://github.com/everettjf/zlldb/pull/3)             | Python   | [1](https://github.com/everettjf/zlldb/pulls?q=is%3Apr+author%3Aacumen1005)            |
-|   4 | [Aquaman](https://github.com/bawn/Aquaman)                        | [2021-03-10](https://github.com/bawn/Aquaman/pull/7)                | [2021-03-10](https://github.com/bawn/Aquaman/pull/7)                | Swift    | [1](https://github.com/bawn/Aquaman/pulls?q=is%3Apr+author%3Aacumen1005)               |
-|   5 | [HanziPinyin](https://github.com/teambition/HanziPinyin)          | [2024-03-02](https://github.com/teambition/HanziPinyin/pull/9)      | [2024-03-02](https://github.com/teambition/HanziPinyin/pull/9)      | Swift    | [1](https://github.com/teambition/HanziPinyin/pulls?q=is%3Apr+author%3Aacumen1005)     |
+|   1 | [flutter](https://github.com/flutter/flutter)                     | [2023-02-06](https://github.com/flutter/flutter/pull/120081)        | [2023-03-19](https://github.com/flutter/flutter/pull/122973)        | Dart     | [2](https://github.com/flutter/flutter/pulls?q=is%3Apr+author%3Aacumen1005)            |
+|   2 | [WeChatICU-ForMac](https://github.com/MustangYM/WeChatICU-ForMac) | [2021-04-14](https://github.com/MustangYM/WeChatICU-ForMac/pull/32) | [2021-05-07](https://github.com/MustangYM/WeChatICU-ForMac/pull/35) | md       | [2](https://github.com/MustangYM/WeChatICU-ForMac/pulls?q=is%3Apr+author%3Aacumen1005) |
+|   3 | [HanziPinyin](https://github.com/teambition/HanziPinyin)          | [2024-03-02](https://github.com/teambition/HanziPinyin/pull/9)      | [2024-03-02](https://github.com/teambition/HanziPinyin/pull/9)      | Swift    | [1](https://github.com/teambition/HanziPinyin/pulls?q=is%3Apr+author%3Aacumen1005)     |
+|   4 | [zlldb](https://github.com/everettjf/zlldb)                       | [2021-04-25](https://github.com/everettjf/zlldb/pull/3)             | [2021-04-25](https://github.com/everettjf/zlldb/pull/3)             | Python   | [1](https://github.com/everettjf/zlldb/pulls?q=is%3Apr+author%3Aacumen1005)            |
+|   5 | [Aquaman](https://github.com/bawn/Aquaman)                        | [2021-03-10](https://github.com/bawn/Aquaman/pull/7)                | [2021-03-10](https://github.com/bawn/Aquaman/pull/7)                | Swift    | [1](https://github.com/bawn/Aquaman/pulls?q=is%3Apr+author%3Aacumen1005)               |
 | sum |                                                                   |                                                                     |                                                                     |          |                                                                                      7 |
 
 ## The repos I stared (random 10)
-| ID |                                 REPO                                  | STAREDDATE |  LANGUAGE  | LATESTUPDATE |
-|----|-----------------------------------------------------------------------|------------|------------|--------------|
-|  1 | [frameit-frames](https://github.com/fastlane/frameit-frames)          | 2024-03-05 | JavaScript | 2026-11-19   |
-|  2 | [Todo](https://github.com/fatbobman/Todo)                             | 2024-02-24 | Swift      | 2024-10-30   |
-|  3 | [photoprism](https://github.com/photoprism/photoprism)                | 2023-12-16 | Go         | 2026-11-23   |
-|  4 | [FabulaItemsProvider](https://github.com/jasudev/FabulaItemsProvider) | 2024-04-11 | Swift      | 2026-11-23   |
-|  5 | [SunKit](https://github.com/SunKit-Swift/SunKit)                      | 2023-08-22 | Swift      | 2026-10-22   |
-|  6 | [hermes-agent](https://github.com/NousResearch/hermes-agent)          | 2026-03-11 | Python     | 2026-11-23   |
-|  7 | [WaterfallGrid](https://github.com/paololeonardi/WaterfallGrid)       | 2024-04-29 | Swift      | 2026-11-20   |
-|  8 | [VariableBlurView](https://github.com/aheze/VariableBlurView)         | 2024-02-03 | Swift      | 2026-10-29   |
-|  9 | [Setting](https://github.com/aheze/Setting)                           | 2024-02-03 | Swift      | 2026-11-19   |
-| 10 | [ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home)            | 2024-12-16 | Python     | 2026-11-23   |
+| ID |                                                  REPO                                                  | STAREDDATE |  LANGUAGE  | LATESTUPDATE |
+|----|--------------------------------------------------------------------------------------------------------|------------|------------|--------------|
+|  1 | [OutlinedLabel](https://github.com/adrianorezena/OutlinedLabel)                                        | 2024-11-20 | Swift      | 2026-09-18   |
+|  2 | [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)                       | 2026-08-02 | TypeScript | 2026-11-29   |
+|  3 | [openai-agents-python](https://github.com/openai/openai-agents-python)                                 | 2026-03-10 | Python     | 2026-11-29   |
+|  4 | [loopx](https://github.com/loopx-project/loopx)                                                        | 2026-08-02 | Python     | 2026-11-29   |
+|  5 | [Signal-iOS](https://github.com/signalapp/Signal-iOS)                                                  | 2023-12-16 | Swift      | 2026-11-29   |
+|  6 | [IceCubesApp](https://github.com/Dimillian/IceCubesApp)                                                | 2023-10-14 | Swift      | 2026-11-29   |
+|  7 | [prompts.chat](https://github.com/f/prompts.chat)                                                      | 2023-05-23 | MDX        | 2026-11-29   |
+|  8 | [financial-management](https://github.com/LuoDi-Nate/financial-management)                             | 2026-06-15 | Java       | 2026-11-28   |
+|  9 | [macparakeet](https://github.com/moona3k/macparakeet)                                                  | 2026-05-12 | Swift      | 2026-11-25   |
+| 10 | [Xcode-Build-Optimization-Agent-Skill](https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill) | 2026-03-28 | Python     | 2026-11-25   |
 
 <!--END_SECTION:my_github-->
