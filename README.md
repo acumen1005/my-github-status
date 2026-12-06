@@ -42,17 +42,17 @@
 | sum |                                                                   |                                                                     |                                                                     |          |                                                                                      7 |
 
 ## The repos I stared (random 10)
-| ID |                                                  REPO                                                  | STAREDDATE |  LANGUAGE  | LATESTUPDATE |
-|----|--------------------------------------------------------------------------------------------------------|------------|------------|--------------|
-|  1 | [OutlinedLabel](https://github.com/adrianorezena/OutlinedLabel)                                        | 2024-11-20 | Swift      | 2026-09-18   |
-|  2 | [TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)                       | 2026-08-02 | TypeScript | 2026-11-29   |
-|  3 | [openai-agents-python](https://github.com/openai/openai-agents-python)                                 | 2026-03-10 | Python     | 2026-11-29   |
-|  4 | [loopx](https://github.com/loopx-project/loopx)                                                        | 2026-08-02 | Python     | 2026-11-29   |
-|  5 | [Signal-iOS](https://github.com/signalapp/Signal-iOS)                                                  | 2023-12-16 | Swift      | 2026-11-29   |
-|  6 | [IceCubesApp](https://github.com/Dimillian/IceCubesApp)                                                | 2023-10-14 | Swift      | 2026-11-29   |
-|  7 | [prompts.chat](https://github.com/f/prompts.chat)                                                      | 2023-05-23 | MDX        | 2026-11-29   |
-|  8 | [financial-management](https://github.com/LuoDi-Nate/financial-management)                             | 2026-06-15 | Java       | 2026-11-28   |
-|  9 | [macparakeet](https://github.com/moona3k/macparakeet)                                                  | 2026-05-12 | Swift      | 2026-11-25   |
-| 10 | [Xcode-Build-Optimization-Agent-Skill](https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill) | 2026-03-28 | Python     | 2026-11-25   |
+| ID |                                   REPO                                   | STAREDDATE |  LANGUAGE  | LATESTUPDATE |
+|----|--------------------------------------------------------------------------|------------|------------|--------------|
+|  1 | [GPTs](https://github.com/linexjlin/GPTs)                                | 2024-07-04 | md         | 2026-12-05   |
+|  2 | [VariableBlurView](https://github.com/aheze/VariableBlurView)            | 2024-02-03 | Swift      | 2026-10-29   |
+|  3 | [App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) | 2026-03-20 | Go         | 2026-12-06   |
+|  4 | [Signal-iOS](https://github.com/signalapp/Signal-iOS)                    | 2023-12-16 | Swift      | 2026-12-04   |
+|  5 | [super_editor](https://github.com/Flutter-Bounty-Hunters/super_editor)   | 2023-08-09 | Dart       | 2026-12-04   |
+|  6 | [hermes-agent](https://github.com/NousResearch/hermes-agent)             | 2026-03-11 | Python     | 2026-12-06   |
+|  7 | [Scrapling](https://github.com/D4Vinci/Scrapling)                        | 2026-03-10 | Python     | 2026-12-06   |
+|  8 | [benkyo-ai](https://github.com/idiotbaka/benkyo-ai)                      | 2026-06-12 | JavaScript | 2026-11-01   |
+|  9 | [IrregularGradient](https://github.com/joogps/IrregularGradient)         | 2024-02-06 | Swift      | 2026-10-20   |
+| 10 | [RubyText](https://github.com/YeungKC/RubyText)                          | 2025-02-13 | Dart       | 2026-09-23   |
 
 <!--END_SECTION:my_github-->
